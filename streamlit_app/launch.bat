@@ -1,0 +1,9 @@
+@echo off
+echo Starting Future-Charge EV Demand Prediction App...
+echo.
+echo Installing required packages...
+pip install -r requirements.txt
+echo.
+echo Launching Streamlit app...
+streamlit run app.py
+pause

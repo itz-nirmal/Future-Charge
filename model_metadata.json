@@ -1,0 +1,42 @@
+{
+  "model_type": "Decision Tree",
+  "training_date": "2025-07-29 15:54:49",
+  "dataset_shape": [
+    1986218,
+    58
+  ],
+  "feature_count": 26,
+  "performance": {
+    "r2_score": 1.0,
+    "rmse": 0.0,
+    "mae": 0.0
+  },
+  "feature_columns": [
+    "chargingDuration",
+    "kWhDelivered",
+    "dayIndicator",
+    "Percent Electric Vehicles",
+    "Vehicle Primary Use_encoded",
+    "availability",
+    "issue",
+    "lattitude",
+    "longitude",
+    "pincode",
+    "type",
+    "city_encoded",
+    "pricing_encoded",
+    "state_encoded",
+    "connectionTime_decimal_hour",
+    "connectionTime_decimal_day_of_week",
+    "connectionTime_decimal_month",
+    "connectionTime_decimal_year",
+    "connectionTime_decimal_is_weekend",
+    "connectionTime_decimal_is_peak_hour",
+    "Date_hour",
+    "Date_day_of_week",
+    "Date_month",
+    "Date_year",
+    "Date_is_weekend",
+    "Date_is_peak_hour"
+  ]
+}
